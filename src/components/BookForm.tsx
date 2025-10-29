@@ -102,25 +102,6 @@ export default function BookForm({ book, onSubmit, onCancel }: BookFormProps) {
             allowLeadingZeros
           />
         </FormControl>
-        {/* <div>
-          <label
-            htmlFor="price"
-            className="block text-sm font-medium text-gray-700"
-          >
-            Price
-          </label>
-          <input
-            type="number"
-            id="price"
-            value={formData.price}
-            onChange={(e) =>
-              setFormData({ ...formData, price: parseFloat(e.target.value) })
-            }
-            className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500"
-            required
-            step="0.01"
-          />
-        </div> */}
         <FormControl sx={{ mt: 1, width: '100%' }}>
           <TextField 
             id="currency" 
@@ -133,24 +114,6 @@ export default function BookForm({ book, onSubmit, onCancel }: BookFormProps) {
             fullWidth
           />
         </FormControl>
-        {/* <div>
-          <label
-            htmlFor="currency"
-            className="block text-sm font-medium text-gray-700"
-          >
-            Currency
-          </label>
-          <input
-            type="text"
-            id="currency"
-            value={formData.currency}
-            onChange={(e) =>
-              setFormData({ ...formData, currency: e.target.value })
-            }
-            className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500"
-            required
-          />
-        </div> */}
       </Stack>
 
       <FormControl sx={{ mt: 1, width: '100%' }}>

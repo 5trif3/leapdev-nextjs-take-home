@@ -18,12 +18,14 @@ interface BookCardProps {
 
 export default function BookCard({ book, onEdit, onDelete }: BookCardProps) {
   return (
-    <Grid size={4} position='relative' width='100%'>
+    <Grid size={{xs: 12, md: 5.75, lg: 3.75 }} width="100%">
       <Card elevation={5} raised sx={{ overflow: 'hidden', borderRadius: 2 }}>
         <CardMedia
-          sx={{ height: '300px' }}
+          component="img"
+          sx={{ height: '300px', objectFit: 'cover' }}
           image={book.coverImage}
           title={`Cover of ${book.title}`}
+          alt={`Cover of ${book.title}`}
         />
         <CardContent sx={{ p: 4 }}>
           <Typography variant="h3" fontWeight='bold' mb={1}>{book.title}</Typography>
@@ -33,7 +35,6 @@ export default function BookCard({ book, onEdit, onDelete }: BookCardProps) {
           </Stack>
           <Typography variant="body1" color='textPrimary'>{book.author}</Typography>
           <Typography variant="body1" color='success' mb={2}>{book.currency} {book.price.toFixed(2)}</Typography>
-          {/* <Typography variant="body1" color='textPrimary' mb={4}>{book.currency} {book.price.toFixed(2)}</Typography> */}
           <Typography variant="body2" color='textPrimary'>{book.description}</Typography>
         </CardContent>
         <CardActions>

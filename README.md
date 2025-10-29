@@ -18,9 +18,15 @@ Please implement the following:
 
 2. Implement dark mode that includes a switcher to go back to light mode. DONE
 
+    I used useColorScheme hook from MUI to manage the modes (light, dark). This avoids 'recreating the wheel'. This function can also be achieved by using useContext hook with 2 separate CSS Classes (light and dark) and store the context in cookie/localstorage so the mode persists even after page reload.
+
 3. Deleting a book displays a JavaScript alert. Replace this with modern UX. DONE
 
+    I reused the modal component but applied different functions on the buttons, as well as updated the contents based on the original alert implementation. This makes use of the 'Dialog' component from MUI.
+
 4. Add a rating system that goes up to 5 stars. DONE
+
+    Since the property 'rating' is already in the form, I made use of the 'Rating' component from MUI and then passed the necessary props into the component. I added a text input for rating value for the add/update form. 
 
 5. There is a bug in the code. Find it and fix it. DONE
 
